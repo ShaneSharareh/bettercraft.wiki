@@ -1,7 +1,1 @@
-MVP Checklist
-* Product Listings
-* Shopping Cart
-* Comments / Reviews
-* Search
-* Bonus: Categories
-* Bonus: Favorites
+[MVP List](https://github.com/ShaneSharareh/fullstackproject/wiki/MVP-List)
