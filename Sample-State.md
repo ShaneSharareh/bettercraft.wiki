@@ -47,6 +47,23 @@
         price: "$10.00"  
         auth_id: 2
        }
+ 7: {
+        id: 7,
+        name: "Superhero Comic Book Personalized",
+        img_url : "assets/images/comic-personalized.jpeg"
+        description: "Personalized super comic book of you and your significant other, or even a best friend",
+        price: "$90.00"  
+        auth_id: 3
+       }
+
+  8: {
+        id: 8,
+        name: "Personalized Pop Art Mug",
+        img_url : "assets/images/pop-goes-the-world.jpeg"
+        description: "A classy mug honoring pop culture and diversities",
+        price: "$15.00"  
+        auth_id: 3
+       }
     },
 
    Reviews: {
@@ -68,7 +85,21 @@
         body: "Not a fan, the minute we put this in the oven sparks were everywhere",
         product_id: 5, 
         author_Id: 2,
-      }
+      },
+
+     13: {
+        id: 13,
+        body: "Bought this for my significant other and I's anniversary. A little cheesy, but definitely brought laughs and tears",
+        product_id: 7, 
+        author_Id: 1,
+        },
+
+     14: {
+        id: 14,
+        body: "The creativity behind this is great; however, when I bought this I saw a piece of gum on it. Definitely not impressed",
+        product_id: 8, 
+        author_Id: 2,
+        }
       },
   },
 
