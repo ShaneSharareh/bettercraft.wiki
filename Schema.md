@@ -21,7 +21,7 @@
 | name        | string    | not null, indexed             |
 | description | text      | not null                      |
 | price       | string    | not null                      |
-| user_id     | integer   | not null, indexed, foreign key|
+| author_id   | integer   | not null, indexed, foreign key|
 | created_at  | datetime  | not null                      |
 | updated_at  | datetime  | not null                      |
 
@@ -46,7 +46,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | product_id  | integer   | not null, indexed, foreign key |
-| user_id     | integer   | not null, indexed, foreign key |
+| author_id   | integer   | not null, indexed, foreign key |
 | body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
