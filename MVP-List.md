@@ -1,5 +1,5 @@
 Etsy is a space where individuals can turn their creativity into great opportunity, and where buyers can discover several unique 
-items, some even being personalized and  hand made 
+items, some even being personalized and  handmade  
 
 ###  1. Hosting on Heroku (ETA 1 day)
 ###  2. New account creation, login, and guest/demo login (ETA 2 days)
