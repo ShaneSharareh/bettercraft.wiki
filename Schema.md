@@ -1,6 +1,4 @@
-% Please add the following required packages to your document preamble:
-% \usepackage[table,xcdraw]{xcolor}
-% If you use beamer only pass "xcolor=table" option, i.e. \documentclass[xcolor=table]{beamer}
+
 \begin{table}[]
 \begin{tabular}{lll}
 \cellcolor[HTML]{FFF}{\color[HTML]{24292E} \textbf{column name}} & data type & details                   \\
