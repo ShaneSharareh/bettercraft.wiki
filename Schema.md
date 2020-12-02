@@ -18,12 +18,15 @@
 | column name | data type | details                       |
 |-------------|-----------|------------------------------ |
 | id          | integer   | not null, indexed primary key |
-| name        | string    | not null                      |
+| name        | string    | not null, indexed             |
 | description | text      | not null                      |
 | price       | string    | not null                      |
-| user_id     | integer   | not null, indexed             |
+| user_id     | integer   | not null, indexed, foreign key|
 | created_at  | datetime  | not null                      |
 | updated_at  | datetime  | not null                      |
+
+* index on name, unique: true
+* index on user_id
 
 
 ## Shopping Cart
@@ -47,3 +50,23 @@
 | body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+* index on user_id
+* index on product_id, 
+
+
+## carted_items
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| product_id  | integer   | not null, indexed, foreign key |
+| cart_id     | integer   | not null, indexed, foreign key |
+| quantity    | integer   | not null,                      |
+| body        | text      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
+* index on product_id, unique: true
+* index on cart_id, unique: true
