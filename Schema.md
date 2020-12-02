@@ -27,7 +27,7 @@
 | updated_at  | datetime  | not null                      |
 
 * index on name, unique: true
-* index on user_id
+* index on author_id
 
 
 ## Shopping Cart
@@ -52,7 +52,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on user_id
+* index on author_id
 * index on product_id, 
 
 
