@@ -13,8 +13,13 @@ items, some even being personalized and  handmade
    * Users can add items to shopping cart
 
 ###  4. Shopping Cart(ETA 1-2 days)
+   * Users remove item from shopping cart
+   * Users can order item(s) (for now will just remove item from cart)
 ###  5. Comments / Reviews(ETA 1 DAY)
+   * Users can make a review on certain items, when logged in
+   * Users can edit/delete their own reviews
 ###  6. Search(ETA 2 DAYS)
+   * Users can search for items in the store that are either exact or similar(aka contains the word searched for)
 ###  7. Production README (ETA 1 DAYS)
 ###  8. Bonus: Categories
 ###  9. Bonus: Favorites
