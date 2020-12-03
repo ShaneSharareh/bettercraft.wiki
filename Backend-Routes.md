@@ -2,25 +2,20 @@ Backend Routes
 HTML
 GET / StaticPagesController#root
 # API Endpoints
-
 ***
-
-## users
-
+ ### users
 ***
 
 * ```**GET** /api/users``` - returns the user info
 * ```**POST** /api/users``` - sign up a new user
 
-
-## session
-
+ ### session
 ***
 
 * ```**POST** /api/session``` - log in a user
 * ```**DELETE** /api/session``` - log out a user
 
-**products**
+### products
 ***
 
 * ``` GET /api/products``` - returns all products
@@ -29,7 +24,7 @@ GET / StaticPagesController#root
 * ``` PATCH /api/products/:id``` - edits a product
 * ``` DELETE /api/product/:id``` - removes a product
 
-**reviews**
+### reviews
 ***
 
 * ``` GET /api/reviews``` - returns all reviews
