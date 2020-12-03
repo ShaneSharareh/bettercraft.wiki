@@ -7,14 +7,14 @@ GET / StaticPagesController#root
  ### users
 ***
 
-* ```**GET** /api/users``` - returns the user info
-* ```**POST** /api/users``` - sign up a new user
+* ```GET /api/users``` - returns the user info
+* ```POST /api/users``` - sign up a new user
 
  ### session
 ***
 
-* ```**POST** /api/session``` - log in a user
-* ```**DELETE** /api/session``` - log out a user
+* ```POST /api/session``` - log in a user
+* ```DELETE /api/session``` - log out a user
 
 ### products
 ***
