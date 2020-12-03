@@ -22,8 +22,7 @@
 | id          | integer   | not null, indexed primary key |
 | name        | string    | not null, indexed             |
 | description | text      | not null                      |
-| image_url   | string    | not null                      |
-| price       | string    | not null                      |
+| price       | integer   | not null                      |
 | author_id   | integer   | not null, indexed, foreign key|
 | buyer_id    | integer   | not null, indexed, foreign key|
 | created_at  | datetime  | not null                      |
