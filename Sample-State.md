@@ -28,8 +28,6 @@
         description: "customizable gold necklace with users initials,
         price: "$20.00"  
         sellerId: 1
-        buyerId: 2
-
      
       },
       5: {
@@ -39,7 +37,6 @@
         description: "customized a pie pan with a recipe for your lover this christmas!!",
         price: "$40.00"  
         sellerId: 1
-        buyerId: 3
       },
 
       6: {
@@ -49,7 +46,6 @@
         description: "handcraft some moon and stars from the following designs in the dropdown list!!",
         price: "$10.00"  
         sellerId: 2
-        buyerId: 1
        }
  7: {
         id: 7,
@@ -58,7 +54,6 @@
         description: "Personalized super comic book of you and your significant other, or even a best friend",
         price: "$90.00"  
         sellerId: 3
-        buyerId: 2
        }
 
   8: {
@@ -67,7 +62,7 @@
         imgUrl : "assets/images/pop-goes-the-world.jpeg"
         description: "A classy mug honoring pop culture and diversities",
         price: "$15.00"  
-        authId: 3
+        seller: 3
        }
     },
 
