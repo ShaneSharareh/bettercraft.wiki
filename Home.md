@@ -1,5 +1,5 @@
 Welcome To the Etsy Clone wikipage
-# Etys Clone Design Documents
+# Etsy Clone Design Documents
 [Etsy Clone Live](#)
 * [MVP List](https://github.com/ShaneSharareh/fullstackproject/wiki/MVP-List)
 * [Schema](https://github.com/ShaneSharareh/fullstackproject/wiki/Schema)
