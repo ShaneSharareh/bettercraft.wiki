@@ -1,4 +1,4 @@
-Welcome To the Etsy Clone wikipage
+Welcome to My Etsy Clone wikipage
 # Etsy Clone Design Documents
 [Etsy Clone Live](#)
 * [MVP List](https://github.com/ShaneSharareh/fullstackproject/wiki/MVP-List)
