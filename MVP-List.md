@@ -10,6 +10,6 @@ items, some even being personalized and  handmade
 ###  4. Shopping Cart(ETA 1-2 days)
 ###  5. Comments / Reviews(ETA 1 DAY)
 ###  6. Search(ETA 2 DAYS)
-###  7. Production Readme (ETA 1 DAYS)
+###  7. Production README (ETA 1 DAYS)
 ###  8. Bonus: Categories
 ###  9. Bonus: Favorites
