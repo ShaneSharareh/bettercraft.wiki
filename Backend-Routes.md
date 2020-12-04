@@ -7,8 +7,8 @@ GET / StaticPagesController#root
  ### users
 ***
 
-* ```GET /api/users``` - returns the user info
-* ```POST /api/users``` - sign up a new user
+* ```GET /api/user``` - returns the user info
+* ```POST /api/user``` - sign up a new user
 
  ### session
 ***
@@ -21,9 +21,9 @@ GET / StaticPagesController#root
 
 * ``` GET /api/products``` - returns all products
 * ``` GET /api/products/:id``` - returns a product
-* ``` POST /api/products``` - creates a new product
-* ``` PATCH /api/products/:id``` - edits a product
-* ``` DELETE /api/product/:id``` - removes a product
+* ``` POST /api/products``` - creates a new product(bonus)
+* ``` PATCH /api/products/:id``` - edits a product(bonus)
+* ``` DELETE /api/product/:id``` - removes a product(bonus)
 
 ### reviews
 ***
@@ -33,3 +33,11 @@ GET / StaticPagesController#root
 * ``` POST /api/reviews``` - creates a new review
 * ``` PATCH /api/reviews/:id``` - edits a review
 * ``` DELETE /api/reviews/:id``` - removes a review
+
+
+### carts
+***
+
+* ``` GET /api/user:id/cart:id/products``` - returns a review
+* ``` POST /api/user:id/cart:id/product:id/``` - creates a new review
+* ``` DELETE /api/reviews/:id``` - removes an item
