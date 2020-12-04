@@ -26,7 +26,7 @@
          id: 4,
         name: "engraved charm necklace",
         imgUrl : "assets/images/charm-necklace ",
-        description: "customizable gold necklace with users initials,
+        description: "customizable gold necklace with users initials",
         price: 20.00,  
         sellerId: 1
      
