@@ -27,7 +27,7 @@
         name: "engraved charm necklace",
         imgUrl : "assets/images/charm-necklace ",
         description: "customizable gold necklace with users initials,
-        price: "$20.00"  
+        price: 20.00,  
         sellerId: 1
      
       },
@@ -36,7 +36,7 @@
         name: "oven safe pie pan with lovers hand written recipe",
         imgUrl : "assets/images/oven-safe-pan.jpeg ",
         description: "customized a pie pan with a recipe for your lover this christmas!!",
-        price: "$40.00"  
+        price: 40.00,  
         sellerId: 1
       },
 
@@ -45,7 +45,7 @@
         name: "personalized moon and stars",
         imgUrl : "assets/images/cust-moon.jpeg",
         description: "handcraft some moon and stars from the following designs in the dropdown list!!",
-        price: "$10.00",  
+        price: 10.00,  
         sellerId: 2
        }
  7: {
@@ -53,7 +53,7 @@
         name: "Superhero Comic Book Personalized",
         imgUrl : "assets/images/comic-personalized.jpeg",
         description: "Personalized super comic book of you and your significant other, or even a best friend",
-        price: "$90.00",  
+        price: 90.00,  
         sellerId: 3
        }
 
@@ -62,7 +62,7 @@
         name: "Personalized Pop Art Mug",
         imgUrl : "assets/images/pop-goes-the-world.jpeg",
         description: "A classy mug honoring pop culture and diversities",
-        price: "$15.00",  
+        price: 15.00,  
         sellerId: 3
        }
     },
