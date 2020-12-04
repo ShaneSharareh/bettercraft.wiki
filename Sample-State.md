@@ -25,7 +25,7 @@
       4: {
          id: 4,
         name: "engraved charm necklace",
-        imgUrl : "assets/images/charm-necklace "
+        imgUrl : "assets/images/charm-necklace ",
         description: "customizable gold necklace with users initials,
         price: "$20.00"  
         sellerId: 1
@@ -34,7 +34,7 @@
       5: {
         id: 5,
         name: "oven safe pie pan with lovers hand written recipe",
-        imgUrl : "assets/images/oven-safe-pan.jpeg "
+        imgUrl : "assets/images/oven-safe-pan.jpeg ",
         description: "customized a pie pan with a recipe for your lover this christmas!!",
         price: "$40.00"  
         sellerId: 1
@@ -43,27 +43,27 @@
       6: {
         id: 6,
         name: "personalized moon and stars",
-        imgUrl : "assets/images/cust-moon.jpeg"
+        imgUrl : "assets/images/cust-moon.jpeg",
         description: "handcraft some moon and stars from the following designs in the dropdown list!!",
-        price: "$10.00"  
+        price: "$10.00",  
         sellerId: 2
        }
  7: {
         id: 7,
         name: "Superhero Comic Book Personalized",
-        imgUrl : "assets/images/comic-personalized.jpeg"
+        imgUrl : "assets/images/comic-personalized.jpeg",
         description: "Personalized super comic book of you and your significant other, or even a best friend",
-        price: "$90.00"  
+        price: "$90.00",  
         sellerId: 3
        }
 
   8: {
         id: 8,
         name: "Personalized Pop Art Mug",
-        imgUrl : "assets/images/pop-goes-the-world.jpeg"
+        imgUrl : "assets/images/pop-goes-the-world.jpeg",
         description: "A classy mug honoring pop culture and diversities",
-        price: "$15.00"  
-        seller: 3
+        price: "$15.00",  
+        sellerId: 3
        }
     },
 
@@ -71,21 +71,21 @@
       10: {
         id: 10,
         body: "I bought this necklace for my boyfriend and he LOVED it",
-        productId: 4 
-        reviewerId: 2,
+        productId: 4, 
+        reviewerId: 2
 
         },
       11: {
         id: 11,
         body: "Bought this for my daughter in Alaska, now every time she looks at the moon, she remembers me",
         productId: 6, 
-        reviewerId: 1,
+        reviewerId: 1
       },
       12: {
         id: 12,
         body: "Not a fan, the minute we put this in the oven sparks were everywhere",
         productId: 5, 
-        reviewerId: 2,
+        reviewerId: 2
       },
 
      13: {
