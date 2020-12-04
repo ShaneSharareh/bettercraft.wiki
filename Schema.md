@@ -29,9 +29,9 @@
 * has many reviews(from the reviews table)
 
 **```reviews```**
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| ```id```          | integer   | not null, primary key          |
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| ```id```         | integer   | not null, primary key          |
 |```product_id```  | integer   | not null, indexed, foreign key |
 |```reviewer_id``` | integer   | not null, indexed, foreign key |
 |```body```        | text      | not null                       |
