@@ -50,6 +50,7 @@
 |``` product_id```  | integer   | not null, indexed, foreign key |
 |``` created_at```  | datetime  | not null                       |
 |``` updated_at```  | datetime  | not null                       |
+
 *index on cart_id 
 *index on product_id
 *belongs to a cart(from carts table)
