@@ -38,6 +38,6 @@ GET / StaticPagesController#root
 ### carts
 ***
 
-* ``` GET /api/user:id/cart:id/products``` - returns all products in card
-* ``` POST /api/user:id/cart:id/product:id/``` - adds a new product
+* ``` GET /api/user:id/cart_id/products``` - returns all products in card
+* ``` POST /api/user:id/cart_id/product:id/``` - adds a new product
 * ``` DELETE /api/reviews/:id``` - removes an removes a product
