@@ -6,7 +6,7 @@
    * SessionForm
 * ```/signup```
    * SessionForm
-* ```/userId```
+* ```/user/userId```
    * user show page that displays the products they are selling
 * ```/user/:userId/cart```
    * show page for the buyers cart with their products
