@@ -51,10 +51,10 @@
 |``` created_at```  | datetime  | not null                       |
 |``` updated_at```  | datetime  | not null                       |
 
-*index on cart_id 
-*index on product_id
-*belongs to a cart(from carts table)
-*belongs to a product(from products table)
+* index on cart_id 
+* index on product_id
+* belongs to a cart(from carts table)
+* belongs to a product(from products table)
 
 **```carts```**
 |       column name | data type | details                        |
