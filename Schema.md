@@ -15,8 +15,7 @@
 * has many products(from products table)
 
 
-## Products
-
+**```products```**
 | column name       | data type | details                       |
 |-------------------|-----------|------------------------------ |
 |```id```           | integer   | not null, indexed primary key |
@@ -32,8 +31,7 @@
 * has many carted_products(from the carts table) 
 * has many reviews(from the reviews table)
 
-## Reviews
-
+**```reviews```**
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | ```id```          | integer   | not null, primary key          |
@@ -48,8 +46,7 @@
 * belongs to a reviewer(from the users table)
 * belongs to a product(from the products table)
 
-## carted_items
-
+**```carted_items```**
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 |```id```     | integer   | not null, primary key          |
@@ -58,8 +55,7 @@
 |``` created_at```  | datetime  | not null                       |
 |``` updated_at```  | datetime  | not null                       |
 
-## carts
-
+**```carts```**
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 |```id```          | integer   | not null, primary key          |
