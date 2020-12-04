@@ -47,7 +47,7 @@
         description: "handcraft some moon and stars from the following designs in the dropdown list!!",
         price: 10.00,  
         sellerId: 2
-       }
+       },
  7: {
         id: 7,
         name: "Superhero Comic Book Personalized",
