@@ -25,7 +25,7 @@
 |``` updated_at```  | datetime  | not null                       |
 * index on seller_id
 * belongs to seller(from the users table)
-* has many carted_products(from the carts table) 
+* has many carted_products(from the carted_items table) 
 * has many reviews(from the reviews table)
 
 **```reviews```**
