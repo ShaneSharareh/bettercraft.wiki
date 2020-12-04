@@ -28,7 +28,7 @@
 * has many carted_products(from the carted_items table) 
 * has many reviews(from the reviews table)
 
-**```reviews```**
+**```reviews```** (CRUD)
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | ```id```         | integer   | not null, primary key          |
