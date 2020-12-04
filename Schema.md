@@ -19,7 +19,7 @@
 |```id```           | integer   | not null, indexed, primary key |
 |```name```         | string    | not null, indexed,             |
 |```description```  | text      | not null                       |
-|``` price```       | integer   | not null                       |
+|``` price```       | double    | not null                       |
 |``` seller_id```   | integer   | not null, indexed, foreign key |
 |``` created_at```  | datetime  | not null                       |
 |``` updated_at```  | datetime  | not null                       |
