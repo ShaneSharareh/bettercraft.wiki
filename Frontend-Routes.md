@@ -1,12 +1,13 @@
-* ```/products``` 
- * this will be the landing page, the index, showing all the products
-* ```/products/:productId```
-   * the product show page
+* ```/products``` - landing page and index of all products
+ * ```ProductItemIndex```
+   * ```ProductItem``` 
+* ```/products/:productId``` - show page for each product
+   * ```ProductItem```  
 * ```/login```
-   * SessionForm
+   * ```SessionForm```
 * ```/signup```
-   * SessionForm
+   * ```SessionForm```
 * ```/user/userId```
    * user show page that displays the products they are selling
-* ```/user/:userId/cart```
-   * show page for the buyers cart with their products
+* ```/user/:userId/cart``` - displays all items
+   
