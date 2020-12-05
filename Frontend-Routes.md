@@ -1,6 +1,6 @@
 * ```/products``` 
  * this will be the landing page, the index, showing all the products
-* ```/products/:product_id```
+* ```/products/:productId```
    * the product show page
 * ```/login```
    * SessionForm
