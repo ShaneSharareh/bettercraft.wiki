@@ -1,6 +1,8 @@
-Backend Routes
-HTML
-GET / StaticPagesController#root
+# Backend Routes
+***
+# HTM
+***
+* ```GET / StaticPagesController#root```
 # API Endpoints
 ***
 
