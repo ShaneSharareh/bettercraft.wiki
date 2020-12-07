@@ -1,4 +1,4 @@
-**```users```**
+## **```users```**
 | column name           | data type | details                   |
 |-----------------------|-----------|---------------------------|
 | ```id ```             | integer   | not null, primary key     |
@@ -13,7 +13,7 @@
 * index on ```session_token```, unique: true
 * has many products to be sold(from ```products``` table)
 
-**```products```**
+## **```products```**
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 |```id```           | integer   | not null, indexed, primary key |
@@ -28,7 +28,7 @@
 * has many carted_products(from the ```carted_items``` table) 
 * has many reviews(from the ```reviews``` table)
 
-**```reviews```**
+## **```reviews```**
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | ```id```         | integer   | not null, primary key          |
@@ -42,7 +42,7 @@
 * belongs to a reviewer(from the ```users``` table)
 * belongs to a product(from the ```products``` table)
 
-**```carted_items```**
+## **```carted_items```**
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 |```id```           | integer   | not null, primary key          |
@@ -56,7 +56,7 @@
 * belongs to a cart(from ```carts``` table)
 * belongs to a product(from ```products``` table)
 
-**```carts```**
+## **```carts```**
 |       column name | data type | details                        |
 |-------------------|-----------|--------------------------------|
 |```id```           | integer   | not null, primary key          |
