@@ -16,6 +16,7 @@ items, some even being personalized and  handmade
    * Users remove item from shopping cart
    * Users can order item(s) (for now will just remove item from cart)
 ###  5. Comments / Reviews(ETA 1 DAY)
+   * This will be my CRUD
    * Users can make a review on certain items, when logged in
    * Users can edit/delete their own reviews
 ###  6. Search(ETA 2 DAYS)
