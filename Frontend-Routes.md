@@ -10,5 +10,5 @@
 * ```/user/userId``` 
    * ```UserShow```- showpage that shows user's profile
 * ```/user/:userId/cart```
-   * ```Cart ``` - displays all items
+   * ```Cart ``` - displays all items added to the cart
    
