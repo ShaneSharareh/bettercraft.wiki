@@ -9,8 +9,8 @@
  ### users
 ***
 
-* ```GET /api/user``` - returns the user info
-* ```POST /api/user``` - sign up a new user
+* ```GET /api/users/:id``` - returns the user info
+* ```POST /api/users/``` - sign up a new user
 
  ### session
 ***
@@ -25,20 +25,14 @@
 * ``` GET /api/products/:id``` - returns a product
 * ``` POST /api/products``` - creates a new product(bonus)
 * ``` PATCH /api/products/:id``` - edits a product(bonus)
-* ``` DELETE /api/product/:id``` - removes a product(bonus)
+* ``` DELETE /api/products/:id``` - removes a product(bonus)
 
 ### reviews
 ***
 
-* ``` GET /api/review/:id``` - returns a review
-* ``` POST /api/reviews``` - creates a new review
+* ``` POST /api/products/:product_id/reviews``` - creates a new review
 * ``` PATCH /api/reviews/:id``` - edits a review
 * ``` DELETE /api/reviews/:id``` - removes a review
 
 
 ### carts
-***
-
-* ``` GET /api/:user_id/cart_id``` - returns all products in card
-* ``` POST /api/:user_id/cart_id/product:id/``` - adds a new product
-* ``` DELETE /api/:user_id/cart_id/product:id``` - removes an removes a product
