@@ -30,7 +30,6 @@
 ### reviews
 ***
 
-* ``` GET /api/reviews``` - returns all reviews
 * ``` GET /api/review/:id``` - returns a review
 * ``` POST /api/reviews``` - creates a new review
 * ``` PATCH /api/reviews/:id``` - edits a review
@@ -40,6 +39,6 @@
 ### carts
 ***
 
-* ``` GET /api/user:id/cart_id``` - returns all products in card
-* ``` POST /api/user:id/cart_id/product:id/``` - adds a new product
-* ``` DELETE /api/user:id/cart_id/product:id``` - removes an removes a product
+* ``` GET /api/:user_id/cart_id``` - returns all products in card
+* ``` POST /api/:user_id/cart_id/product:id/``` - adds a new product
+* ``` DELETE /api/:user_id/cart_id/product:id``` - removes an removes a product
