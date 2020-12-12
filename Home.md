@@ -1,6 +1,6 @@
 Welcome to My Etsy Clone wikipage
-# Etsy Clone Design Documents
-[Etsy Clone Live](https://bettercraft.herokuapp.com/)
+# BetterCraft Design Documents
+[BetterCraft Live](https://bettercraft.herokuapp.com/)
 * [MVP List](https://github.com/ShaneSharareh/fullstackproject/wiki/MVP-List)
 * [Schema](https://github.com/ShaneSharareh/fullstackproject/wiki/Schema)
 * [Sample State](https://github.com/ShaneSharareh/fullstackproject/wiki/Sample-State)
