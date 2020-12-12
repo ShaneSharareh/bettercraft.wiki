@@ -1,4 +1,4 @@
-Welcome to My Etsy Clone wikipage
+BetterCraft wikipage
 # BetterCraft Design Documents
 [BetterCraft Live](https://bettercraft.herokuapp.com/)
 * [MVP List](https://github.com/ShaneSharareh/fullstackproject/wiki/MVP-List)
