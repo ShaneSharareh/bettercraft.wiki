@@ -7,7 +7,7 @@ items, some even being personalized and  handmade
    * Users can use a demo login to try the site
    * Users can't use certain features without logging in (creating chirps & likes)
 ###  3. Product Listings(ETA 2 DAYS)
-   * Users can sell(post) items to sell only when logged in
+   * Users can post items to sell only when logged in
    * Users can view their items or items by other users
    * Users can edit their items
    * Users can add items to shopping cart
